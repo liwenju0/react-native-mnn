@@ -1,0 +1,8 @@
+MNN/
+models/
+OpenCV-android-sdk/
+PaddleOCR/
+opencv2.framework
+react-native/
+sherpa-onnx/
+*zip 
