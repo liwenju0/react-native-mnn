@@ -443,3 +443,5 @@ MnnLib: ❌ failed (OpenCV 冲突)
 **期望结果**: 找到不包含 stitching 或解决宏冲突的方法，完成真机构建
 
 
+
+
