@@ -7,3 +7,5 @@ react-native/
 sherpa-onnx/
 *zip 
 opencv2_simulator.framework/
+
+.DS_Store
